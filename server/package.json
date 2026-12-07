@@ -5,13 +5,13 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && nodemon server.js",
+    "start": "nodemon server.js",
     "migrate": "knex migrate:latest",
     "migrate:down": "knex migrate:down",
     "migrate:rollback": "knex migrate:rollback",
     "seed": "knex seed:run",
     "client": "cd ../client && npm start",
-    "dev": "node init && concurrently -n 'server,client' -c 'green,blue' \"nodemon server.js\" \"npm run client\""
+    "dev": "concurrently -n 'server,client' -c 'green,blue' \"nodemon server.js\" \"npm run client\""
   },
   "repository": {
     "type": "git",
